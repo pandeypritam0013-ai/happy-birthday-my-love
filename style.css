@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#ffd1ff);
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* Loading Screen */
+#loader{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:#fff0f5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+.loader-text{
+    font-size:30px;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    50%{
+        transform:scale(1.2);
+    }
+}
+
+
+/* Password Page */
+#passwordPage{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.box{
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 0 30px #ff69b4;
+}
+
+input{
+    padding:12px;
+    border-radius:20px;
+    border:2px solid pink;
+    margin:15px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#ff4d88;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+
+/* Main Page */
+#mainPage{
+    display:none;
+    padding:30px;
+}
+
+h1{
+    color:#ff1493;
+    font-size:40px;
+    animation:zoom 2s infinite;
+}
+
+@keyframes zoom{
+    50%{
+        transform:scale(1.05);
+    }
+}
+
+
+/* Balloons Hearts */
+.animation{
+    font-size:45px;
+    animation:float 3s infinite;
+}
+
+@keyframes float{
+    50%{
+        transform:translateY(-20px);
+    }
+}
+
+
+/* Photo */
+.photo-box img{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+    border-radius:50%;
+    border:8px solid white;
+    box-shadow:0 0 30px pink;
+    animation:rotate 5s infinite;
+}
+
+@keyframes rotate{
+    50%{
+        transform:scale(1.08);
+    }
+}
+
+
+/* Message */
+.message{
+    background:white;
+    margin:30px auto;
+    padding:25px;
+    max-width:500px;
+    border-radius:25px;
+    font-size:20px;
+    box-shadow:0 0 20px #ff69b4;
+}
+
+
+/* Cake */
+.cake{
+    font-size:80px;
+    animation:bounce 1.5s infinite;
+}
+
+@keyframes bounce{
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+
+/* Final */
+#finalPage{
+    display:none;
+    height:100vh;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
